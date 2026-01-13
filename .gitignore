@@ -1,0 +1,33 @@
+# ======================
+# Python virtual envs
+# ======================
+backend/.venv311/
+
+# ======================
+# Project-specific folders
+# ======================
+backend/data/
+backend/logs/
+backend/ml/
+
+# ======================
+# Python cache files
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======================
+# Environment files
+# ======================
+.env
+.env.*
+
+# ======================
+# OS / Editor junk (optional but recommended)
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

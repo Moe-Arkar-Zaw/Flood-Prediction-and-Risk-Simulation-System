@@ -1,0 +1,259 @@
+no._no.,station_id_station_id,station_name_station_name,district_district,main_basin_main_basin,sub_river_basin_sub_river_basin,last_updated_last_updated,water_level_(m)_(graph)_water_level_(m)_(graph),threshold_normal,threshold_alert,threshold_warning,threshold_danger,state_code,scraped_at
+1,,Sg. Ketil di Kg. Bongor (F2),Baling,Sungai Muda,Sg. Muda,12/01/2026 21:15,59.09,58.0,60.0,61.0,62.0,KDH,2026-01-12 13:45:40
+2,0050321WL,Sg. Sedim di Kg. Sedim (F2),Baling,Sungai Muda,Sg. Muda,12/01/2026 21:15,33.49,33.5,35.0,35.75,36.5,KDH,2026-01-12 13:45:40
+3,0050551WL,Sg. Ketil di Kg. Padang Pulai (F2),Baling,Sungai Muda,Sg. Ketil,12/01/2026 21:15,11.25,13.5,15.5,15.8,16.5,KDH,2026-01-12 13:45:40
+4,1900181WL,Sg. Kuah di Kuah (F2),Langkawi,Sungai Kuah,Sg. Kuah,12/01/2026 21:15,0.55,1.5,2.0,2.2,2.5,KDH,2026-01-12 13:45:40
+5,0090401WL,Sg. Jarak di Kg. Permatang Durian (F2),Kulim,Sungai Perai (Kedah),Sg. Perai,12/01/2026 21:15,4.22,4.0,5.2,5.5,5.84,KDH,2026-01-12 13:45:40
+6,,Sg. Kob di Kg. Baru (F2),Kulim,Sungai Muda,Sg.Muda Kedah Sub-basin,12/01/2026 21:15,35.6,35.0,36.01,36.31,36.61,KDH,2026-01-12 13:45:40
+7,0050401WL,Sg. Wang Pinang (F2),Kulim,Sungai Perai (Kedah),Sg. Wang Pinang,12/01/2026 21:15,24.6,24.0,28.4,28.7,29.0,KDH,2026-01-12 13:45:40
+8,0050801WL,Sg. Muda di Kg. Lubuk Pusing (F2),Sik,Sungai Muda,Sg. Muda,12/01/2026 20:30,34.22,33.0,37.0,37.5,38.0,KDH,2026-01-12 13:45:40
+9,,Sg. Chepir di Titi Pekan Sik (F2),Sik,Sungai Muda,Sg. Chepir,12/01/2026 21:15,34.98,32.0,35.95,36.25,37.4,KDH,2026-01-12 13:45:40
+10,0020441WL,Sg. Pendang di Pekan Pendang (F2),Pendang,Sungai Kedah,Sg. Kedah,12/01/2026 21:15,1.62,1.8,2.6,3.1,3.3,KDH,2026-01-12 13:45:40
+11,0040071WL,Sg. Singkir di Kg. Singkir Genting (F2),Yan,Sungai Singkir,Sg. Singkir,12/01/2026 21:15,6.08,6.0,7.8,8.1,8.5,KDH,2026-01-12 13:45:40
+12,0040081WL,Sg. Gurun Diversion di Titi Teras (F2),Yan,Sungai Udang,Sg. Udang (KDH),12/01/2026 21:15,2.91,2.55,2.98,3.28,3.58,KDH,2026-01-12 13:45:40
+13,,Sg. Nawa di Kg. Pokok Sena Lama (F2),Pokok Sena,Sungai Kedah,Sg. Nawa,12/01/2026 21:15,9.14,9.0,10.5,10.7,11.0,KDH,2026-01-12 13:45:40
+14,6397411,Sg. Melaka di Padang Matsirat,Langkawi,Sungai Melaka (Kedah),Sg. Melaka,12/01/2026 21:15,2.38,2.9,3.1,3.19,3.4,KDH,2026-01-12 13:45:40
+15,K000009,Sg. Badak di Akademi Binaan Malaysia (ABM),Kubang Pasu,Sungai Kedah,Sg. Badak,12/01/2026 21:30,64.99,64.0,65.5,66.0,67.0,KDH,2026-01-12 13:45:40
+16,6405401,Sg. Sintok di UUM Sintok,Kubang Pasu,Sungai Kedah,Sg. Sintok,12/01/2026 21:30,41.47,42.0,44.0,44.15,44.5,KDH,2026-01-12 13:45:40
+17,6204480,Sg. Bata di Kg. Bata,Kubang Pasu,Sungai Kedah,Sg. Bata,12/01/2026 21:00,7.32,6.5,8.53,8.83,9.14,KDH,2026-01-12 13:45:40
+18,6204422,Sg. Tanjung Pauh di Tanjung Pauh,Kubang Pasu,Sungai Kedah,Sg. Tanjung Pauh,12/01/2026 21:00,1.99,1.8,4.3,4.7,5.1,KDH,2026-01-12 13:45:40
+19,6204401,Sg. Padang Terap di Kepala Batas,Kubang Pasu,Sungai Kedah,Sg. Padang Terap,12/01/2026 21:30,1.66,1.5,3.5,3.59,3.8,KDH,2026-01-12 13:45:40
+20,K000006,Sg. Durian Burung di Kota Putra,Padang Terap,Sungai Kedah,Sg. Durian Burung,12/01/2026 21:30,81.16,80.0,85.0,89.0,90.0,KDH,2026-01-12 13:45:40
+21,K000007,Sg. Sari di Kilang Gula Padang Terap,Padang Terap,Sungai Kedah,Sg. Sari,12/01/2026 21:30,25.0,25.0,27.0,27.5,28.5,KDH,2026-01-12 13:45:40
+22,6106480,Sg. Naka di Naka,Padang Terap,Sungai Kedah,Sg. Naka,12/01/2026 21:00,27.09,27.0,32.0,32.5,33.0,KDH,2026-01-12 13:45:40
+23,6205480,Sg. Padang Terap di Kuala Nerang (F2),Padang Terap,Sungai Kedah,Sg. Padang Terap,12/01/2026 21:15,14.58,12.0,14.61,14.91,15.21,KDH,2026-01-12 13:45:40
+24,No Data,Sg. Anak Bukit di Taman Aman,Kota Setar,Sungai Kedah,Sg. Anak Bukit,12/01/2026 21:00,1.36,1.5,2.0,2.3,2.6,KDH,2026-01-12 13:45:40
+25,MADA0120,Sg. Kedah di Jambatan Lebuhraya,Kota Setar,Sungai Kedah,Sg. Kedah,12/01/2026 21:00,1.47,1.3,1.5,1.8,2.1,KDH,2026-01-12 13:45:40
+26,6201165,Sg. Titi Kerbau di Kubur Panjang,Pendang,Sungai Kedah,Sg. Titi Kerbau,12/01/2026 21:00,2.55,3.5,5.85,6.0,6.3,KDH,2026-01-12 13:45:40
+27,5905480,Sg. Pendang di Pondok Chegar,Pendang,Sungai Kedah,Sg. Pendang,12/01/2026 21:00,2.03,16.5,19.0,19.3,20.0,KDH,2026-01-12 13:45:40
+28,5706402,Sg. Chepir di Bt. 5,Sik,Sungai Muda,Sg. Chepir,12/01/2026 21:00,30.06,31.0,32.2,32.44,33.0,KDH,2026-01-12 13:45:40
+29,5708401,Sg. Ketil di Kg. Baru,Baling,Sungai Muda,Sg. Ketil,12/01/2026 21:00,81.03,81.5,83.5,83.65,84.0,KDH,2026-01-12 13:45:40
+30,5608418,Sg. Ketil di Kuala Pegang,Baling,Sungai Muda,Sg. Ketil,12/01/2026 21:30,34.34,35.0,36.0,36.75,37.5,KDH,2026-01-12 13:45:40
+31,5606401,Sg. Sedim di Kg. Sedim,Baling,Sungai Muda,Sg. Sedim,12/01/2026 21:30,33.37,33.5,35.0,35.75,36.5,KDH,2026-01-12 13:45:40
+32,5606410,Sg. Muda di Jambatan Syed Omar,Kuala Muda,Sungai Muda,Sg. Muda,12/01/2026 21:30,7.15,8.0,12.1,12.4,13.1,KDH,2026-01-12 13:45:40
+33,MADA0134,Sg. Gurun di Kg. Perupok,Yan,Sungai Udang,Sg. Gurun,12/01/2026 21:00,1.64,1.2,3.0,3.25,3.5,KDH,2026-01-12 13:45:40
+34,5206405,Sg. Serdang di Kg. Majidee Tengah,Bandar Baharu,Sungai Kerian (Kedah),Sg. Serdang,12/01/2026 21:15,10.7,11.6,12.0,12.3,13.0,KDH,2026-01-12 13:45:40
+35,,Sg. Pedu di Jambatan Bukit Buloh (F2),Padang Terap,Sungai Kedah,Sg. Pedu,12/01/2026 21:15,19.71,16.5,19.7,21.0,21.3,KDH,2026-01-12 13:45:40
+36,,Sg. Chepir di Ulu Jerai Namek (F2),Sik,Sungai Muda,Sg. Chepir,12/01/2026 21:15,42.44,41.0,43.0,44.0,44.6,KDH,2026-01-12 13:45:40
+37,0050811WL,Sg. Chapar di Sek. Keb. Sri Ampang (F2),Sik,Sungai Muda,Sg. Muda,12/01/2026 21:15,69.86,69.0,71.4,71.7,72.0,KDH,2026-01-12 13:45:40
+38,0020501WL,Sg. Titi Kerbau di Kubur Panjang (F2),Pendang,Sungai Kedah,Sg. Titi Kerbau,12/01/2026 21:15,1.55,2.0,3.4,3.7,4.0,KDH,2026-01-12 13:45:40
+39,0050461WL,Sg. Ketil Hulu di Tanjung Pari (F2),Baling,Sungai Muda,Sg. Ketil,12/01/2026 21:15,121.66,122.0,124.0,125.0,126.0,KDH,2026-01-12 13:45:40
+1,4907422,Sg. Kurau di Bt. 14 Batu Kurau,Larut Matang dan Selama,Sungai Kurau,Sg. Kurau,12/01/2026 21:30,19.31,23.5,24.0,24.7,25.4,PRK,2026-01-12 13:45:41
+2,4911445,Sg. Plus di Kg. Lintang,Kuala Kangsar,Sungai Perak,Sg. Pelus,12/01/2026 21:30,52.33,52.0,54.0,54.24,54.8,PRK,2026-01-12 13:45:41
+3,0181371WL,Sg. Perak di Pekan Manong (RHN),Kuala Kangsar,Sungai Perak,Sg. Perak,12/01/2026 21:15,23.91,24.42,25.0,25.6,26.85,PRK,2026-01-12 13:45:41
+4,0181351WL,Sg. Chemor di Kg. Cik Zainal (RHN),Kinta,Sungai Perak,Sg. Kinta,12/01/2026 21:15,73.59,73.65,74.2,74.8,75.5,PRK,2026-01-12 13:45:41
+5,0181331WL,Emp. Ulu Kinta (RHN),Kinta,Sungai Perak,Sg. Kinta,12/01/2026 17:15,245.01,243.5,246.5,248.0,249.5,PRK,2026-01-12 13:45:41
+6,4510463,Sg. Kinta di Kuala Pari,Kinta,Sungai Perak,Sg. Kinta,12/01/2026 21:30,29.93,30.8,35.0,35.3,36.0,PRK,2026-01-12 13:45:41
+7,4511468,Sg. Raia di Keramat Pulai,Kinta,Sungai Perak,Sg. Raia,12/01/2026 20:45,43.38,43.0,44.5,44.75,45.0,PRK,2026-01-12 13:45:41
+8,0181341WL,Sg. Kampar di Kg. Baru Kuala Dipang (RHN),Kampar,Sungai Perak,Sg. Kinta,12/01/2026 21:15,21.01,21.41,22.0,22.2,23.4,PRK,2026-01-12 13:45:41
+9,4209493,Sg. Perak di Teluk Sena,Perak Tengah,Sungai Perak,Sg. Perak,12/01/2026 21:30,8.67,9.5,11.0,11.5,12.0,PRK,2026-01-12 13:45:41
+10,4109401,Sg. Perak di Kg. Gajah,Perak Tengah,Sungai Perak,Sg. Perak,12/01/2026 21:30,4.74,5.5,6.5,6.7,7.0,PRK,2026-01-12 13:45:41
+11,3901401,Sg. Bidor di Changkat Jong,Hilir Perak,Sungai Perak,Sg. Bidor,12/01/2026 21:30,1.79,2.0,3.1,3.22,3.5,PRK,2026-01-12 13:45:41
+12,3814416,Sg. Slim di Slim River,Muallim,Sungai Bernam (Perak),Sg. Slim,12/01/2026 21:30,24.36,23.5,24.9,25.2,25.4,PRK,2026-01-12 13:45:41
+1,3516423,Sg. Kerling di Kerling,Hulu Selangor,Sungai Selangor,Sg. Kerling,12/01/2026 21:30,43.73,45.0,47.6,47.9,48.3,SEL,2026-01-12 13:45:42
+2,3516424,Sg. Selangor di Ampang Pecah,Hulu Selangor,Sungai Selangor,Sg. Selangor,12/01/2026 21:30,50.27,50.1,51.3,51.6,51.9,SEL,2026-01-12 13:45:42
+3,3416403,Sg. Batang Kali di Batang Kali,Hulu Selangor,Sungai Selangor,Sg. Batang Kali,12/01/2026 21:30,32.26,34.0,35.2,35.5,35.8,SEL,2026-01-12 13:45:42
+4,3416402,Sg. Liam di Ulu Yam,Hulu Selangor,Sungai Selangor,Sg. Liam,12/01/2026 21:45,32.52,35.0,37.3,37.9,38.3,SEL,2026-01-12 13:45:42
+5,3316401,Sg. Serendah di Serendah,Hulu Selangor,Sungai Selangor,Sg. Serendah,12/01/2026 21:30,34.12,34.0,35.8,36.1,36.4,SEL,2026-01-12 13:45:42
+6,3315481,Sg. Guntong di Kg. Sungai Buaya,Hulu Selangor,Sungai Selangor,Sg. Guntong,12/01/2026 21:30,14.18,15.0,18.0,18.5,19.0,SEL,2026-01-12 13:45:42
+7,3615412,Sg. Bernam di Tanjung Malim,Hulu Selangor,Sungai Bernam,Sg. Bernam,12/01/2026 21:30,35.96,38.3,40.6,40.9,41.1,SEL,2026-01-12 13:45:42
+8,3714480,Sg. Bernam di Kg. Sg. Selisek,Hulu Selangor,Sungai Bernam,Sg. Bernam,12/01/2026 21:30,24.58,23.0,26.1,26.8,27.1,SEL,2026-01-12 13:45:42
+9,3813411,Sg. Bernam di Jambatan SKC,Hulu Selangor,Sungai Bernam,Sg. Bernam,12/01/2026 21:30,15.32,16.6,18.1,18.6,19.1,SEL,2026-01-12 13:45:42
+10,3808401,Sg. Bernam di Sg. Air Tawar,Sabak Bernam,Sungai Bernam,Sg. Bernam,12/01/2026 21:30,0.23,1.0,4.3,4.6,4.9,SEL,2026-01-12 13:45:42
+11,3711402,Sg. Bernam di Rimba KDR,Sabak Bernam,Sungai Bernam,Sg. Bernam,12/01/2026 21:30,-0.01,1.0,1.7,2.0,2.3,SEL,2026-01-12 13:45:42
+12,3411418,P/A Pekan Tg. Karang,Kuala Selangor,Sungai Tengi,Sg. Tengi,12/01/2026 21:30,0.62,1.8,2.0,2.2,2.3,SEL,2026-01-12 13:45:42
+13,0200101WL,Sg. Kajang di Tg. Karang,Kuala Selangor,Sungai Tengi,Sg. Tengi,12/01/2026 21:30,0.01,0.5,1.0,1.5,2.0,SEL,2026-01-12 13:45:42
+14,3414421,Sg. Selangor di Rantau Panjang,Kuala Selangor,Sungai Selangor,Sg. Selangor,12/01/2026 21:30,3.86,4.5,6.8,7.3,7.8,SEL,2026-01-12 13:45:42
+15,3313445,Sg. Selangor di Kg. Asahan,Kuala Selangor,Sungai Selangor,Sg. Selangor,12/01/2026 21:30,0.31,0.2,3.22,3.38,3.54,SEL,2026-01-12 13:45:42
+16,,Sg. Selangor di Kg. Lubuk Jaya,Kuala Selangor,Sungai Selangor,Sg. Selangor,12/01/2026 21:30,0.72,1.5,1.75,2.0,2.5,SEL,2026-01-12 13:45:42
+17,3312446,Sg. Selangor di Teluk Penyamun (Jeti),Kuala Selangor,Sungai Selangor,Sg. Selangor,12/01/2026 21:30,0.48,1.3,2.1,2.6,3.1,SEL,2026-01-12 13:45:42
+18,3312447,P/A Sg. Yu 1,Kuala Selangor,Sungai Selangor,Sg. Yu,12/01/2026 21:30,-9999.0,1.5,1.8,2.0,2.3,SEL,2026-01-12 13:45:42
+19,3313470,Sg. Buloh di Parit Mahang,Kuala Selangor,Sungai Buloh,Sg. Buloh,12/01/2026 21:30,2.83,1.0,3.5,4.0,4.5,SEL,2026-01-12 13:45:42
+20,0200111WL,Sg. Sembilang di Kg. Bukit Kerayong,Kuala Selangor,Sungai Sembilang,Sg. Sembilang,12/01/2026 21:30,2.28,3.5,4.0,4.5,5.0,SEL,2026-01-12 13:45:42
+21,3315401,Sg. Rawang di Taman Tun Teja,Gombak,Sungai Selangor,Sg. Rawang,12/01/2026 21:30,32.98,32.8,34.3,34.8,35.3,SEL,2026-01-12 13:45:42
+22,3315443,Sg. Rawang di Rawang Tin,Gombak,Sungai Selangor,Sg. Rawang,12/01/2026 21:30,25.42,27.9,28.2,28.5,28.8,SEL,2026-01-12 13:45:42
+23,3315480,Sg. Gong di Country Homes Rawang,Gombak,Sungai Selangor,Sg. Gong,12/01/2026 21:30,15.9,15.8,18.5,19.0,19.5,SEL,2026-01-12 13:45:42
+24,3215480,Sg. Kuang di Kg. Melayu Seri Kundang,Gombak,Sungai Selangor,Sg. Kuang,12/01/2026 21:30,21.25,20.8,22.7,23.2,23.7,SEL,2026-01-12 13:45:42
+25,3216467,Sg. Batu di Batu Caves,Gombak,Sungai Klang,Sg. Batu,12/01/2026 21:30,48.92,48.9,51.0,51.5,52.0,SEL,2026-01-12 13:45:42
+26,3217401,Sg. Gombak di Batu 10,Gombak,Sungai Klang,Sg. Gombak,12/01/2026 21:30,75.28,76.4,76.7,77.0,77.3,SEL,2026-01-12 13:45:42
+27,0232941WL,Sg. Kemensah di Kg. Kemensah,Gombak,Sungai Klang,Sg. Kemensah,12/01/2026 21:30,59.41,60.0,61.0,61.5,62.0,SEL,2026-01-12 13:45:42
+28,3115180,Sg. Buloh di Paya Jaras,Petaling,Sungai Buloh,Sg. Buloh,12/01/2026 21:30,17.96,22.0,23.7,24.3,25.2,SEL,2026-01-12 13:45:42
+29,0220291,Sg. Bakul di Kg. Budiman,Petaling,Sungai Kapar Besar,Sg. Bakul,12/01/2026 21:30,5.39,7.1,7.4,7.7,8.0,SEL,2026-01-12 13:45:42
+30,3017445,Sg. Kuyoh di Seri Kembangan,Petaling,Sungai Klang,Sg. Kuyoh,12/01/2026 21:30,36.49,36.5,38.5,39.0,40.0,SEL,2026-01-12 13:45:42
+31,3016402,Sg. Penchala di Jalan 222,Petaling,Sungai Klang,Sg. Penchala,12/01/2026 21:30,16.93,18.0,21.0,21.5,22.0,SEL,2026-01-12 13:45:42
+32,3016402,Sg. Penchala di Kg. Gandhi,Petaling,Sungai Klang,Sg. Penchala,12/01/2026 21:30,10.49,10.3,13.0,14.0,15.0,SEL,2026-01-12 13:45:42
+33,3015436,Sg. Klang di Puchong Drop,Petaling,Sungai Klang,Sg. Klang,12/01/2026 21:30,4.85,7.5,9.0,9.5,10.0,SEL,2026-01-12 13:45:42
+34,3115403,Sg. Kayu Ara di Taman Mayang,Petaling,Sungai Klang,Sg. Kayu Ara,12/01/2026 21:30,14.26,14.5,17.0,17.5,18.0,SEL,2026-01-12 13:45:42
+35,3115404,Sg. Damansara di Kg. Melayu Subang,Petaling,Sungai Klang,Sg. Damansara,12/01/2026 21:30,14.58,14.6,16.4,16.9,17.4,SEL,2026-01-12 13:45:42
+36,3015490,Sg. Damansara di TTDI Jaya,Petaling,Sungai Klang,Sg. Damansara,12/01/2026 21:30,3.64,3.5,7.3,7.8,8.3,SEL,2026-01-12 13:45:42
+37,0232961WL,Sg. Klang di Kg. Lombong,Klang,Sungai Klang,Sg. Klang,12/01/2026 21:30,-0.51,1.0,2.0,3.0,4.0,SEL,2026-01-12 13:45:42
+38,3015432,Sg. Klang di Taman Sri Muda,Klang,Sungai Klang,Sg. Klang,12/01/2026 21:30,0.09,2.8,4.4,4.7,5.0,SEL,2026-01-12 13:45:42
+39,3015402,Sg. Rasau di Taman Desa Kemuning,Klang,Sungai Klang,Sg. Rasau,12/01/2026 21:45,1.36,1.5,2.6,2.8,3.0,SEL,2026-01-12 13:45:42
+40,0232951WL,P/A Kg. Sg. Kandis,Klang,Sungai Klang,Sg. Kandis,12/01/2026 21:30,-0.16,1.0,2.0,3.0,4.0,SEL,2026-01-12 13:45:42
+41,3015482,Sg. Rasau di Tugu Keris,Klang,Sungai Klang,Sg. Rasau,12/01/2026 21:30,1.89,1.7,3.3,3.6,3.9,SEL,2026-01-12 13:45:42
+42,3014401,Sg. Klang di Bandar Klang,Klang,Sungai Klang,Sg. Klang,12/01/2026 21:30,0.96,2.2,2.4,2.7,3.0,SEL,2026-01-12 13:45:42
+43,3014495,Sg. Klang di Kg. Delek,Klang,Sungai Klang,Sg. Klang,12/01/2026 21:45,-0.27,0.1,0.8,1.0,1.3,SEL,2026-01-12 13:45:42
+44,3112401,Sg. Binjai di Pekan Meru,Klang,Sungai Klang,Sg.Klang,12/01/2026 21:30,2.83,2.8,3.8,4.0,4.2,SEL,2026-01-12 13:45:42
+45,0220301WL,"Sg. Kapar Kechil di Kg. Perepat, Kapar",Klang,Sungai Kapar Kechil,Sg. Kapar Kechil,12/01/2026 21:30,0.36,0.0,0.6,1.0,1.5,SEL,2026-01-12 13:45:42
+46,3014402,P/A Pandamaran,Klang,Sungai Klang,Sg. Aur,12/01/2026 21:30,0.24,1.2,1.8,2.0,2.2,SEL,2026-01-12 13:45:42
+47,3117482,Sg. Ampang di Kg. Lembah Jaya Utara,Hulu Langat,Sungai Klang,Sg. Ampang,12/01/2026 21:30,61.61,60.0,63.2,63.5,63.8,SEL,2026-01-12 13:45:42
+48,3118445,Sg. Lui di Kg. Sg. Lui,Hulu Langat,Sungai Langat,Sg. Lui,12/01/2026 21:30,74.99,76.8,77.3,77.8,78.3,SEL,2026-01-12 13:45:42
+49,3218401,Sg. Langat di TNB Pangsun,Hulu Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,132.38,131.9,132.9,133.4,133.9,SEL,2026-01-12 13:45:42
+50,3118446,Sg. Langat di Batu 20,Hulu Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,88.53,86.8,89.8,90.1,90.4,SEL,2026-01-12 13:45:42
+51,3018402,Sg. Langat di Batu 15,Hulu Langat,Sungai Langat,Sg. Langat,12/01/2026 21:45,53.49,52.1,55.3,55.6,55.9,SEL,2026-01-12 13:45:42
+52,3017482,Sg. Langat di Batu 12,Hulu Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,39.27,39.4,41.4,42.1,42.4,SEL,2026-01-12 13:45:42
+53,3017408,Sg. Balak di Kg. Baru Balakong,Hulu Langat,Sungai Langat,Sg. Balak,12/01/2026 21:30,35.44,37.0,37.3,37.6,37.9,SEL,2026-01-12 13:45:42
+54,3115404,Sg. Jelok di Taman TTDI Grove,Hulu Langat,Sungai Langat,Sg. Jelok,12/01/2026 21:30,34.28,35.1,35.85,36.15,36.45,SEL,2026-01-12 13:45:42
+55,3017409,Sg. Kantan,Hulu Langat,Sungai Langat,Sg. Kantan,12/01/2026 21:30,26.23,27.25,28.5,28.8,29.1,SEL,2026-01-12 13:45:42
+56,2917401,Sg. Langat di Pekan Kajang,Hulu Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,22.33,22.9,24.4,25.4,26.4,SEL,2026-01-12 13:45:42
+57,2917402,Sg. Langat di Taman West Country Kajang,Hulu Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,18.52,19.65,21.4,21.9,22.4,SEL,2026-01-12 13:45:42
+58,3018401,Sg. Semenyih di Kg. Pasir,Hulu Langat,Sungai Langat,Sg. Semenyih,12/01/2026 21:30,47.98,48.3,48.8,49.8,50.3,SEL,2026-01-12 13:45:42
+59,2918403,Sg. Semenyih di Jalan Seri Tanjung,Hulu Langat,Sungai Langat,Sg. Semenyih,12/01/2026 21:30,31.35,31.0,34.0,34.5,35.0,SEL,2026-01-12 13:45:42
+60,2918401,Sg. Semenyih di Rinching,Hulu Langat,Sungai Langat,Sg. Semenyih,12/01/2026 21:30,20.0,22.0,24.0,24.5,25.6,SEL,2026-01-12 13:45:42
+61,2817480,Sg. Semenyih di Pekan Bangi Lama,Hulu Langat,Sungai Langat,Sg. Semenyih,12/01/2026 21:45,13.37,13.7,15.7,16.2,16.7,SEL,2026-01-12 13:45:42
+62,0241301WL,Sg. Beranang di Kg. Sesapan Batu Rembau,Hulu Langat,Sungai Langat,Sg. Beranang,12/01/2026 21:30,31.93,32.5,34.0,34.5,35.0,SEL,2026-01-12 13:45:42
+63,2817403,Sg. Langat di Jenderam Hilir,Sepang,Sungai Langat,Sg. Langat,12/01/2026 21:30,7.62,7.4,10.4,10.7,11.0,SEL,2026-01-12 13:45:42
+64,2817404,Sg. Jenderam di Jenderam Hulu,Sepang,Sungai Langat,Sg. Jenderam,12/01/2026 21:30,9.58,8.9,11.0,12.0,12.3,SEL,2026-01-12 13:45:42
+65,2717420,Sg. Jijan di Taman Desa Merpati,Sepang,Sungai Langat,Sg. Jijan,12/01/2026 21:30,9.08,11.1,11.4,11.7,12.0,SEL,2026-01-12 13:45:42
+66,2717401,Sg. Labu di Kg. Salak Tinggi,Sepang,Sungai Langat,Sg. Batang Labu,12/01/2026 21:30,6.93,7.0,8.2,8.7,9.2,SEL,2026-01-12 13:45:42
+67,2816480,Sg. Labu di Kg. Labu Lanjut (Masjid KLIA),Sepang,Sungai Langat,Sg. Batang Labu,12/01/2026 21:30,3.6,4.1,7.0,8.0,9.0,SEL,2026-01-12 13:45:42
+68,2816441,Sg. Langat di Dengkil,Sepang,Sungai Langat,Sg. Langat,12/01/2026 21:30,3.41,3.9,6.4,6.9,7.5,SEL,2026-01-12 13:45:42
+69,2816443,Sg. Langat di Bukit Changgang,Kuala Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,0.84,1.9,3.3,3.8,4.2,SEL,2026-01-12 13:45:42
+70,2815480,Sg. Langat di JPS Sg. Manggis,Kuala Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,0.92,0.5,2.2,2.7,3.2,SEL,2026-01-12 13:45:42
+71,2814401,P/A Kg. Teluk Pulai,Kuala Langat,Sungai Langat,Sg. Langat,12/01/2026 21:30,0.42,0.7,1.3,1.6,1.9,SEL,2026-01-12 13:45:42
+72,2914401,RS Batu 8,Kuala Langat,Sungai Langat,Sg. Langat,12/01/2026 21:45,0.08,0.1,1.4,1.7,2.0,SEL,2026-01-12 13:45:42
+73,2615480,Sg. Kundang di Kg. Kundang,Kuala Langat,Sungai Kundang,Sg. Kundang,12/01/2026 21:30,1.32,1.8,2.8,3.3,3.8,SEL,2026-01-12 13:45:42
+1,2626401,Sg. Muar di Kg. Awat,Segamat,Sungai Muar,Sg. Muar,12/01/2026 21:15,16.2,18.0,18.95,19.35,19.95,JHR,2026-01-12 13:45:43
+2,2526411,Sg. Muar di Buloh Kasap,Segamat,Sungai Muar,Sg. Muar,12/01/2026 21:15,4.76,7.3,7.92,8.53,9.14,JHR,2026-01-12 13:45:43
+3,2430409,Sg. Juaseh di Ayer Panas,Segamat,Sungai Muar,Sg. Juaseh,12/01/2026 21:15,44.4,45.0,45.8,46.4,47.0,JHR,2026-01-12 13:45:43
+4,2529401,Sg. Juaseh di Felda Kemelah,Segamat,Sungai Muar,Sg. Juaseh,12/01/2026 21:15,18.78,25.0,27.0,27.6,28.2,JHR,2026-01-12 13:45:43
+5,2530401,Sg. Segamat di Segamat Kecil,Segamat,Sungai Muar,Sg. Segamat,12/01/2026 21:15,34.57,34.0,36.1,36.7,37.3,JHR,2026-01-12 13:45:43
+6,2528414,Sg. Segamat di Bandar Segamat,Segamat,Sungai Muar,Sg. Segamat,12/01/2026 21:15,3.18,5.0,7.92,8.53,9.14,JHR,2026-01-12 13:45:43
+7,2528413,Sg. Genuang,Segamat,Sungai Muar,Sg. Genuang,12/01/2026 21:15,3.7,6.0,8.0,8.5,9.0,JHR,2026-01-12 13:45:43
+8,0200012,Sg. Muar di Jeti Kg. Tekam,Segamat,Sungai Muar,Sg. Muar,12/01/2026 21:15,1.1,2.0,2.5,3.5,4.0,JHR,2026-01-12 13:45:43
+9,2330402,Sg. Labis di Kg. Gatom,Segamat,Sungai Muar,Sg. Labis,12/01/2026 21:15,36.95,36.0,39.9,40.5,41.1,JHR,2026-01-12 13:45:43
+10,2130402,Sg. Lenik di Kangkar Chaah,Segamat,Sungai Batu Pahat,Sg. Lenik,12/01/2026 21:15,8.42,11.0,12.6,12.72,13.0,JHR,2026-01-12 13:45:43
+11,2328401,Sg. Muar di Bukit Kepong,Muar,Sungai Muar,Sg. Muar,12/01/2026 21:15,0.0,1.0,2.0,2.74,3.3,JHR,2026-01-12 13:45:43
+12,2127401,Sg. Muar di Kg. Olak Sepam,Muar,Sungai Muar,Sg. Muar,12/01/2026 21:15,1.12,1.65,2.0,2.3,2.5,JHR,2026-01-12 13:45:43
+13,2127474,Sg. Muar di Panchor,Muar,Sungai Muar,Sg. Muar,12/01/2026 21:15,0.54,0.52,2.0,2.3,2.5,JHR,2026-01-12 13:45:43
+14,0230996,Sg. Terap di Kg. Parit Wahid,Muar,Sungai Muar,Sg. Terap,12/01/2026 21:15,1.68,1.2,4.0,5.0,6.0,JHR,2026-01-12 13:45:43
+15,2026402,Sg. Terap di Kg. Sg. Terap,Muar,Sungai Muar,Sg. Terap,12/01/2026 21:15,0.09,0.5,2.15,2.5,2.75,JHR,2026-01-12 13:45:43
+16,0152637,Sg. Sarang Buaya di Kg. Parit Tengah,Muar,Sungai Sarang Buaya,Sg. Sarang Buaya,12/01/2026 21:15,1.8,0.5,2.0,3.0,4.0,JHR,2026-01-12 13:45:43
+17,2226402,Sg. Belemang Besar di Simpang 5 Darat,Tangkak,Sungai Muar,Sg. Muar,12/01/2026 21:15,3.58,2.7,4.0,5.0,5.5,JHR,2026-01-12 13:45:43
+18,2125410,Sg. Senduk,Tangkak,Sungai Muar,Sg. Senduk,12/01/2026 21:15,0.33,0.1,0.5,0.8,1.0,JHR,2026-01-12 13:45:43
+19,2025401,Pintu Air Tanjung Agas,Tangkak,Sungai Muar,Sg. Muar,12/01/2026 21:15,-0.22,1.2,4.0,5.0,6.0,JHR,2026-01-12 13:45:43
+20,2225401,Sg. Tangkak di Kg. Seri Ma'amor,Tangkak,Sungai Kesang (Johor),Sg. Tangkak,12/01/2026 21:15,1.62,2.0,3.0,3.5,4.0,JHR,2026-01-12 13:45:43
+21,2027401,Sg. Kesang di Telok Rimba,Tangkak,Sungai Kesang (Johor),Sg. Kesang,12/01/2026 21:15,1.68,2.2,2.5,3.0,3.5,JHR,2026-01-12 13:45:43
+22,2130401,Sg. Lenik di Ladang Chaah,Batu Pahat,Sungai Batu Pahat,Sg. Lenik,12/01/2026 21:15,4.73,4.1,6.0,6.5,7.0,JHR,2026-01-12 13:45:43
+23,2030401,Empangan Bekok,Batu Pahat,Sungai Batu Pahat,Sg. Bekok,12/01/2026 21:15,16.14,16.0,18.2,18.7,19.2,JHR,2026-01-12 13:45:43
+24,2130422,Sg. Bekok di Bt. 77 Jln. Yong Peng,Batu Pahat,Sungai Batu Pahat,Sg. Bekok,12/01/2026 21:15,3.77,5.0,6.55,6.73,7.16,JHR,2026-01-12 13:45:43
+25,2030402,Sg. Bekok di Bandar Yong Peng,Batu Pahat,Sungai Batu Pahat,Sg. Bekok,12/01/2026 20:45,0.61,1.6,2.0,2.4,2.74,JHR,2026-01-12 13:45:43
+26,1931425,Empangan Sembrong,Batu Pahat,Sungai Batu Pahat,Sg. Sembrong,12/01/2026 21:15,8.55,9.0,10.0,11.0,12.0,JHR,2026-01-12 13:45:43
+27,1931423,Sg. Sembrong di Bt. 2 Sembrong,Batu Pahat,Sungai Batu Pahat,Sg. Sembrong,12/01/2026 21:15,1.2,2.1,2.74,3.2,3.66,JHR,2026-01-12 13:45:43
+28,1831480,Sg. Sembrong di Parit Karjo,Batu Pahat,Sungai Batu Pahat,Sg. Sembrong,12/01/2026 21:15,-0.03,1.3,2.0,2.1,2.3,JHR,2026-01-12 13:45:43
+29,1829454,Sg. Simpang Kanan di Parit Besar,Batu Pahat,Sungai Batu Pahat,Sg. Simpang Kanan,12/01/2026 21:15,0.64,0.5,1.6,1.8,2.0,JHR,2026-01-12 13:45:43
+30,1841499,Sg. Simpang Kanan di Parit Belemam,Batu Pahat,Sungai Batu Pahat,Sg. Simpang Kanan,12/01/2026 21:15,0.51,1.0,2.0,2.3,2.5,JHR,2026-01-12 13:45:43
+31,1929401,Sg. Simpang Kiri di Sri Medan,Batu Pahat,Sungai Batu Pahat,Sg. Simpang Kiri,12/01/2026 21:15,-0.07,1.4,2.0,2.09,2.3,JHR,2026-01-12 13:45:43
+32,1928462,Sg. Simpang Kiri di Parit Sulong,Batu Pahat,Sungai Batu Pahat,Sg. Simpang Kiri,12/01/2026 21:15,0.9,0.5,1.4,1.6,1.8,JHR,2026-01-12 13:45:43
+33,1928464,Sg. Simpang Kiri di Tebing Tinggi,Batu Pahat,Sungai Batu Pahat,Sg. Simpang Kiri,12/01/2026 21:15,0.16,0.5,2.0,2.5,3.0,JHR,2026-01-12 13:45:43
+34,1730482,Sg. Senggarang di Senggarang,Batu Pahat,Sungai Senggarang,Sg. Senggarang,12/01/2026 21:15,2.17,2.7,3.0,3.15,3.5,JHR,2026-01-12 13:45:43
+35,1731492,Sg. Rengit di Rengit,Batu Pahat,Sungai Rengit,Sg. Rengit,12/01/2026 21:15,-0.28,1.0,2.5,2.7,2.9,JHR,2026-01-12 13:45:43
+36,2232402,Sg. Paloh di Pekan Paloh,Kluang,Sungai Endau,Sg. Paloh,12/01/2026 21:15,32.08,32.0,35.0,36.0,37.0,JHR,2026-01-12 13:45:43
+37,2033490,Sg. Mengkibol di Bandar Kluang,Kluang,Sungai Endau,Sg. Mengkibol,12/01/2026 21:15,22.57,23.0,24.0,24.5,25.0,JHR,2026-01-12 13:45:43
+38,2135401,Sg. Kahang di Kg. Contoh,Kluang,Sungai Endau,Sg. Kahang,12/01/2026 21:15,11.12,10.0,13.8,14.1,14.5,JHR,2026-01-12 13:45:43
+39,1832401,Empangan Machap,Kluang,Sungai Benut,Sg. Benut,12/01/2026 21:15,14.73,16.5,17.0,17.1,17.4,JHR,2026-01-12 13:45:43
+40,1833401,Sg. Benut di Simpang Renggam,Kluang,Sungai Benut,Sg. Benut,12/01/2026 21:15,4.89,5.0,6.1,6.6,7.0,JHR,2026-01-12 13:45:43
+41,1834403,Sg. Siam di Kg. Sg. Siam,Kulai,Sungai Johor,Sg. Sayong,12/01/2026 21:15,18.04,19.0,20.1,20.4,20.7,JHR,2026-01-12 13:45:43
+42,1735401,Sg. Siku di Kg. Murni Jaya,Kulai,Sungai Johor,Sg. Sayong,12/01/2026 21:15,17.02,15.0,17.5,17.8,18.1,JHR,2026-01-12 13:45:43
+43,No Data,Kolam Air di Bt. 21 Kulai,Kulai,Sungai Skudai,Sg. Skudai,12/01/2026 21:15,23.68,22.0,24.0,24.5,25.0,JHR,2026-01-12 13:45:43
+44,1636401,Sg. Skudai di Kg. Separa,Kulai,Sungai Skudai,Sg. Skudai,12/01/2026 21:15,13.81,14.0,16.0,16.5,17.0,JHR,2026-01-12 13:45:43
+45,1536401,Kolam Air di Taman Aman,Kulai,Sungai Skudai,Sg. Skudai,12/01/2026 21:15,22.93,23.0,23.7,24.2,24.7,JHR,2026-01-12 13:45:43
+46,1734402,Sg. Ulu Pontian Besar di Kg. Melayu Bukit Batu,Kulai,Sungai Pontian Besar,Sg. Pontian Besar,12/01/2026 21:15,8.58,9.0,10.5,11.0,11.5,JHR,2026-01-12 13:45:43
+47,1635401,Sg. Pontian Besar di Kg. Sri Paya,Kulai,Sungai Pontian Besar,Sg. Pontian Besar,12/01/2026 21:15,-9999.0,9.0,12.0,13.0,14.0,JHR,2026-01-12 13:45:43
+48,1534413,Sg. Pontian Besar di Kg. Kabong,Pontian,Sungai Pontian Besar,Sg. Pontian Besar,12/01/2026 21:15,-0.21,1.2,4.0,5.0,6.0,JHR,2026-01-12 13:45:43
+49,1534403,Sg. Ayer Hitam di Kg. Paya Embun,Pontian,Sungai Pontian Besar,Sg. Ayer Hitam,12/01/2026 21:15,3.27,3.5,4.5,5.0,5.5,JHR,2026-01-12 13:45:43
+50,1732405,Pintu Air Parit Salleh,Pontian,Sungai Benut,Sg. Benut,12/01/2026 21:15,1.41,0.0,2.0,2.3,3.0,JHR,2026-01-12 13:45:43
+51,1435404,Sg. Pulai di Kg. Ulu Pulai,Pontian,Sungai Pulai,Sg. Pulai,12/01/2026 21:15,0.62,0.5,2.4,2.7,3.0,JHR,2026-01-12 13:45:43
+52,No Data,Sg. Gelang Patah di Kg. Baru Muafakat,Johor Bahru,Sungai Pulai,Sg. Gelang Patah,12/01/2026 21:15,0.1,0.5,2.72,2.92,3.22,JHR,2026-01-12 13:45:43
+53,7239550,Kolam Air di Nusa Duta,Johor Bahru,Sungai Danga,Sg. Danga,12/01/2026 21:15,0.85,3.0,4.0,5.0,6.0,JHR,2026-01-12 13:45:43
+54,1536413,Sg. Skudai di Kg. Laut,Johor Bahru,Sungai Skudai,Sg. Skudai,12/01/2026 21:15,0.83,1.0,2.3,2.6,3.0,JHR,2026-01-12 13:45:43
+55,1436401,Parit Keliling di Kg. Pasir,Johor Bahru,Sungai Skudai,Sg. Skudai,12/01/2026 21:15,-0.11,-0.3,0.0,0.5,1.0,JHR,2026-01-12 13:45:43
+56,1537401,Sg. Tebrau di Kg. Maju Jaya,Johor Bahru,Sungai Tebrau,Sg. Tebrau,12/01/2026 21:15,4.79,7.9,8.2,8.8,9.4,JHR,2026-01-12 13:45:43
+57,1537402,Sg. Tebrau di Taman Sri Pandan,Johor Bahru,Sungai Tebrau,Sg. Tebrau,12/01/2026 21:15,1.16,1.0,2.1,2.5,2.9,JHR,2026-01-12 13:45:43
+58,1438402,Sg. Masai di Kg. Sepakat,Johor Bahru,Sungai Masai,Sg. Masai,12/01/2026 21:15,2.5,2.0,4.7,5.3,5.9,JHR,2026-01-12 13:45:43
+59,11111222,Sg. Tiram di Kg. Bukit Dagang,Johor Bahru,Sungai Johor,Sg. Tiram,12/01/2026 21:15,0.95,1.0,2.0,3.0,4.0,JHR,2026-01-12 13:45:43
+60,1836446,Sg. Linggiu di Linggiu,Kota Tinggi,Sungai Johor,Sg. Linggiu,12/01/2026 21:15,26.08,26.0,28.0,29.0,30.0,JHR,2026-01-12 13:45:43
+61,1737451,Sg. Johor di Rantau Panjang,Kota Tinggi,Sungai Johor,Sg. Johor,12/01/2026 21:15,2.6,4.0,7.6,8.7,9.8,JHR,2026-01-12 13:45:43
+62,1738401,Sg. Johor di Kota Tinggi,Kota Tinggi,Sungai Johor,Sg. Johor,12/01/2026 21:15,0.74,0.5,2.0,2.3,2.6,JHR,2026-01-12 13:45:43
+63,0001234,Sg. Sembilang di Kg. Sg. Sembilang,Kota Tinggi,Sungai Johor,Sg. Sembilang,12/01/2026 21:15,-9999.0,13.0,14.5,15.0,16.0,JHR,2026-01-12 13:45:43
+64,1442402,Sg. Pungai di Punggai,Kota Tinggi,Sungai Punggai,Sg. Punggai,12/01/2026 21:15,0.87,0.0,1.1,1.3,1.5,JHR,2026-01-12 13:45:43
+65,1841402,Sg. Sedili Kecil di Sedili Kecil,Kota Tinggi,Sungai Sedili Kecil,Sg. Sedili Kecil,12/01/2026 21:15,0.66,0.7,1.9,2.2,2.5,JHR,2026-01-12 13:45:43
+66,1839496,Sg. Ayer Hitam di Kg. Mawai,Kota Tinggi,Sungai Sedili Besar,Sg. Sedili Besar,12/01/2026 21:15,2.29,1.0,3.0,5.0,6.0,JHR,2026-01-12 13:45:43
+67,2536468,Sg. Endau di Kg. Labong,Mersing,Sungai Endau,Sg. Endau,12/01/2026 21:15,1.22,0.5,1.8,2.0,2.2,JHR,2026-01-12 13:45:43
+68,7360911,Sg. Tenglu Kecil di Kg. Tenglu Kecil,Mersing,Sungai Tenglu Besar,Sg. Tenglu Kecil,12/01/2026 21:15,0.05,0.0,1.2,1.5,1.8,JHR,2026-01-12 13:45:43
+1,0520261WL,Sg. Rompin di Kg. Kerpal (F2),Rompin,Sungai Rompin,Sg. Rompin,12/01/2026 21:15,1.23,1.2,2.0,2.4,2.8,PHG,2026-01-12 13:45:43
+2,0570261WL,Sg. Kuantan di Kem Pesona (F2),Kuantan,Sg. Kuantan,Sg.Kuantan,12/01/2026 21:15,41.53,46.0,50.0,51.0,52.0,PHG,2026-01-12 13:45:43
+3,0590021WL,Sg. Cherating di Jambatan Cherating (F2),Kuantan,Sungai Cherating,Sg. Cherating,12/01/2026 21:15,0.93,1.5,3.0,3.3,4.0,PHG,2026-01-12 13:45:43
+4,0570321WL,Sg. Galing di Kg. Galing (F2),Kuantan,Sungai Kuantan,Sg. Galing,12/01/2026 21:15,0.86,0.7,2.0,2.5,3.0,PHG,2026-01-12 13:45:43
+5,0570311WL,Empangan Chereh (F2),Kuantan,Sungai Kuantan,Sg. Chereh,12/01/2026 21:15,74.2,65.0,70.0,73.0,75.0,PHG,2026-01-12 13:45:43
+6,0520231WL,Sg. Rompin Di Kg. Aur (F2),Rompin,Sungai Rompin,Sg. Jeram,12/01/2026 21:15,15.55,11.0,14.0,15.0,16.0,PHG,2026-01-12 13:45:43
+7,0570241WL,Sg. Kuantan di Kuantan By Pass (F2),Kuantan,Sg. Kuantan,Sg.Kuantan,12/01/2026 21:15,0.94,0.5,3.0,3.15,3.5,PHG,2026-01-12 13:45:43
+8,0570251WL,Sg. Kenau di Sg. Rimau (F2),Kuantan,Sungai Kuantan,Sg. Kenau,12/01/2026 21:15,33.55,32.0,34.0,35.0,36.0,PHG,2026-01-12 13:45:43
+9,'0500531WL,Sg. Anak Endau di Rumah Pam Setajam (F2),Rompin,Sungai Endau (Pahang),Sg. Anak Endau,12/01/2026 21:15,1.48,2.5,3.5,4.5,5.7,PHG,2026-01-12 13:45:43
+10,0570211WL,Sg. Belat di Sri Damai (F2),Kuantan,Sungai Kuantan,Sg. Belat,12/01/2026 21:15,2.87,2.0,3.8,4.3,4.8,PHG,2026-01-12 13:45:43
+11,0500681WL,Sg. Anak Endau di Kg. Denai (F2),Rompin,Sungai Endau (Pahang),Sg. Anak Endau,12/01/2026 21:15,-0.06,0.17,1.5,3.1,3.5,PHG,2026-01-12 13:45:43
+12,0500441WL,Sg. Endau di Kastam Tg. Gemok (F2),Rompin,Sungai Endau (Pahang),Sg. Endau,12/01/2026 21:15,0.47,1.0,3.2,3.38,3.8,PHG,2026-01-12 13:45:43
+13,,Sg. Dong di Jam. Sg. Dong (Laluan 8) (N),Raub,Sungai Pahang,Sg. Dong,12/01/2026 21:15,116.9,116.5,117.2,117.4,118.0,PHG,2026-01-12 13:45:43
+14,,Kg. Sg. Puteri (N),Rompin,Sungai Pahang,Sg. Buan,12/01/2026 21:15,1.23,1.4,2.0,2.8,3.2,PHG,2026-01-12 13:45:43
+15,,Jam. Persimpangan Bentong Barat di Sg. Benus (N),Bentong,Sungai Pahang,Sg. Benus,12/01/2026 21:15,86.43,88.1,88.5,89.0,89.7,PHG,2026-01-12 13:45:43
+16,,Sg. Soi di Jln. Pekan-Kuantan (N),Kuantan,Sungai Kuantan,Sg. Soi,12/01/2026 21:15,2.52,2.0,3.5,4.0,5.0,PHG,2026-01-12 13:45:43
+17,,Sg. Gali @ Jam.Sg. Gali (Laluan 8) (N),Raub,Sungai Pahang,Sg. Gali,12/01/2026 21:15,120.15,120.5,121.0,122.0,122.8,PHG,2026-01-12 13:45:43
+18,0553231WL,Hulu Sg. Merah,Cameron Highlands,Sungai Pahang,Sungai Merah,12/01/2026 14:45,1180.41,1180.62,1182.5,1182.8,1183.4,PHG,2026-01-12 13:45:43
+19,0553211WL,Hulu Sg. Ringlet,Cameron Highlands,Sungai Pahang,Sungai Ringlet,12/01/2026 09:30,1194.06,1194.12,1196.0,1196.5,1196.8,PHG,2026-01-12 13:45:43
+20,0553221WL,Middle Sg. Ringlet,Cameron Highlands,Sungai Pahang,Sungai Ringlet,12/01/2026 21:15,1160.98,1161.12,1162.5,1162.8,1163.2,PHG,2026-01-12 13:45:43
+21,0553241WL,Sg. Ringlet di Pekan Ringlet,Cameron Highlands,Sungai Pahang,Sungai Ringlet,12/01/2026 12:30,1078.89,1079.01,1079.13,1082.5,1083.0,PHG,2026-01-12 13:45:43
+22,0553061WL,Sg. Telom di Blue Valley (F1),Cameron Highlands,Sungai Pahang,Sg. Telum,12/01/2026 21:15,1397.48,1398.4,1399.2,1399.6,1400.0,PHG,2026-01-12 13:45:43
+23,0552351WL,Sg. Ikan (F1),Cameron Highlands,Sungai Pahang,Sg. Ikan,12/01/2026 21:15,1277.31,1277.5,1278.7,1279.0,1279.3,PHG,2026-01-12 13:45:43
+24,4514401,Sg. Ikan,Cameron Highlands,Sungai Pahang,Sg. Ikan,12/01/2026 21:00,1273.71,1277.5,1278.7,1279.0,1279.3,PHG,2026-01-12 13:45:43
+25,0553341WL,Sg. Tringkap di Tringkap (F1),Cameron Highlands,Sungai Pahang,Sg. Telum,12/01/2026 21:15,1415.34,1416.3,1417.6,1417.8,1418.0,PHG,2026-01-12 13:45:43
+26,C00003,Sg. Bertam di SJK (C) Lembah Bertam,Cameron Highlands,Sungai Pahang,Sg. Bertam,12/01/2026 21:00,1015.19,1015.43,1017.5,1018.35,1018.65,PHG,2026-01-12 13:45:43
+27,C00004,Sg. Bertam di Jambatan Kebun,Cameron Highlands,Sungai Pahang,Sg. Bertam,12/01/2026 21:00,997.99,1007.0,1008.0,1009.02,1010.22,PHG,2026-01-12 13:45:43
+28,C00002,Sg. Bertam di Kg. Orang Asli Sg. Tiang,Cameron Highlands,Sungai Pahang,Sg. Bertam,12/01/2026 21:00,924.77,940.35,942.0,942.66,943.66,PHG,2026-01-12 13:45:43
+29,0552981WL,Sg. Bertam di Pos Leryar (F1),Cameron Highlands,Sungai Pahang,Sg. Bertam,12/01/2026 21:00,533.88,533.0,536.0,537.0,538.0,PHG,2026-01-12 13:45:43
+30,0552321WL,Sg. Jelai di Kuala Medang (F1),Lipis,Sungai Pahang,Sg. Jelai,12/01/2026 21:15,80.58,79.5,82.5,83.5,84.5,PHG,2026-01-12 13:45:43
+31,0552281WL,Sg. Tanum di Jam. Chegar Perah (F1),Lipis,Sungai Pahang,Sg. Tanum,12/01/2026 21:15,94.04,94.95,96.5,97.25,98.0,PHG,2026-01-12 13:45:43
+32,0552861WL,Sg. Jelai di Bukit Betong (F1),Lipis,Sungai Pahang,Sg. Jelai,12/01/2026 21:15,66.46,66.0,70.0,71.0,72.0,PHG,2026-01-12 13:45:43
+33,,Sg. Jelai di Jeti Lipis (F1),Lipis,Sungai Pahang,Sg. Jelai,12/01/2026 21:15,59.04,59.0,62.0,64.0,65.5,PHG,2026-01-12 13:45:43
+34,0552231WL,Sg. Jelai di Jeram Bungor (F1),Lipis,Sungai Pahang,Sg. Jelai,12/01/2026 21:15,54.54,55.0,58.0,60.0,62.0,PHG,2026-01-12 13:45:43
+35,0552151WL,Sg. Kechau di Kg. Dusun (F1),Lipis,Sungai Pahang,Sg. Kechau,12/01/2026 20:15,78.24,79.0,80.0,81.0,82.5,PHG,2026-01-12 13:45:43
+36,0552421WL,Sg. Tembeling di Kg. Bantal Seberang (F1),Jerantut,Sungai Pahang,Sg. Tembeling,12/01/2026 21:15,101.39,102.0,104.0,105.0,106.0,PHG,2026-01-12 13:45:43
+37,4324454,Sg. Tembeling di Kuala Tahan,Jerantut,Sungai Pahang,Sg. Tembeling,12/01/2026 21:00,59.97,60.0,64.0,66.0,68.0,PHG,2026-01-12 13:45:43
+38,0552271WL,Sg. Tembeling di Kg. Merting (F1),Jerantut,Sungai Pahang,Sg. Tembeling,12/01/2026 21:15,53.9,52.0,56.0,58.0,60.0,PHG,2026-01-12 13:45:43
+39,0553481WL,Sg. Pahang di Kuala Tembeling,Jerantut,Sungai Pahang,Sg. Pahang,12/01/2026 21:00,45.2,45.0,49.0,51.0,53.0,PHG,2026-01-12 13:45:43
+40,0552401WL,Sg. Pahang di Jerantut Feri (F1),Jerantut,Sungai Pahang,Sg. Pahang,12/01/2026 21:15,40.84,41.0,45.0,47.0,49.0,PHG,2026-01-12 13:45:43
+41,4017401,Sg. Lipis di Batu Malim,Raub,Sungai Pahang,Sg. Lipis,12/01/2026 21:00,112.53,113.2,114.0,114.24,114.8,PHG,2026-01-12 13:45:43
+42,0552341RF,Sg. Dong di Kg. Peruas (F1),Raub,Sungai Pahang,Sg. Dong,12/01/2026 21:00,133.18,132.5,133.6,134.16,135.0,PHG,2026-01-12 13:45:43
+43,0553351WL,Sg. Bentong di Kuala Marong (F1),Bentong,Sungai Pahang,Sg. Bentong,12/01/2026 21:15,84.85,86.0,88.0,88.3,89.0,PHG,2026-01-12 13:45:43
+44,0552291WL,Sg. Telemong di Telemong (F1),Bentong,Sungai Pahang,Sg. Telemong,12/01/2026 21:15,98.21,92.0,98.1,98.6,100.0,PHG,2026-01-12 13:45:43
+45,0553401WL,Sg. Semantan di Kg. Lengkong (F1),Bentong,Sungai Pahang,Sg. Semantan,12/01/2026 21:15,48.94,49.0,51.0,52.0,53.0,PHG,2026-01-12 13:45:43
+46,3420432,Sg. Semantan di Kg. Lengkong,Bentong,Sungai Pahang,Sg. Semantan,12/01/2026 21:00,49.24,49.0,51.0,52.0,53.0,PHG,2026-01-12 13:45:43
+47,0551991WL,Sg. Semantan di Kg. Mempateh,Temerloh,Sungai Pahang,Sg. Semantan,12/01/2026 21:00,39.62,41.0,43.5,45.0,46.0,PHG,2026-01-12 13:45:43
+48,0552041WL,Sg. Pahang di Kuala Krau (F1),Temerloh,Sungai Pahang,Sg. Pahang,12/01/2026 21:15,32.11,34.5,36.5,38.5,40.0,PHG,2026-01-12 13:45:43
+49,0553041WL,Sg. Pahang di Lubuk Pasu (F1),Temerloh,Sungai Pahang,Sg. Pahang,12/01/2026 21:15,24.07,26.0,29.0,31.0,33.0,PHG,2026-01-12 13:45:43
+50,0553091WL,Sg. Triang di Jamb. Keretapi (F1),Bera,Sungai Pahang,Sg. Triang,12/01/2026 21:15,31.55,31.0,33.5,33.8,34.5,PHG,2026-01-12 13:45:43
+51,0551841WL,Sg. Pahang di Waterfront (F1),Bera,Sungai Pahang,Sg. Pahang,12/01/2026 21:15,22.31,24.0,26.0,27.0,28.0,PHG,2026-01-12 13:45:43
+52,0552101WL,Sg. Serting di Jam. Pdg. Gudang (F1),Bera,Sungai Pahang,Sg. Serting,12/01/2026 21:15,27.84,28.2,30.5,31.0,31.5,PHG,2026-01-12 13:45:43
+53,,Sg. Bera di Jam. Sg. Bera (F1),Bera,Sungai Pahang,Sg. Bera,12/01/2026 20:45,19.55,21.0,24.0,25.0,26.0,PHG,2026-01-12 13:45:43
+54,0551951WL,Sg. Jengka di Kg. Jengka Bt.13 (F1),Maran,Sungai Pahang,Sg. Jengka,12/01/2026 21:15,17.24,18.0,22.5,24.5,25.9,PHG,2026-01-12 13:45:43
+55,0553021WL,Sg. Pahang di Kg. Chenor (F1),Maran,Sungai Pahang,Sg. Pahang,12/01/2026 21:00,17.2,16.8,20.7,22.1,23.5,PHG,2026-01-12 13:45:43
+56,0551941WL,Sg. Jempol di Jengka 5 (F1),Maran,Sungai Pahang,Sg. Jempol,12/01/2026 21:15,26.16,27.4,29.0,30.0,31.0,PHG,2026-01-12 13:45:43
+57,3527410,Sg. Pahang di Lubuk Paku,Maran,Sungai Pahang,Sg. Pahang,12/01/2026 21:00,13.44,14.0,17.0,18.0,19.0,PHG,2026-01-12 13:45:43
+58,,Sg. Luit di Kg. Subuh (F1),Maran,Sungai Pahang,Sg. Luit,12/01/2026 21:15,25.33,24.0,25.5,26.0,27.5,PHG,2026-01-12 13:45:43
+59,3428401,Sg. Pahang di Kuala Sg. Chini,Pekan,Sungai Pahang,Sg. Pahang,12/01/2026 21:00,7.22,11.0,14.27,14.46,14.9,PHG,2026-01-12 13:45:43
+60,0551971WL,Sg. Mentiga di Jam. Chini (F1),Pekan,Sungai Pahang,Sg. Mentiga,12/01/2026 21:15,11.43,12.5,15.0,15.5,16.0,PHG,2026-01-12 13:45:43
+61,0552411WL,Sg. Pahang Tua di Pahang Tua (F1),Pekan,Sungai Pahang,Sg. Pahang Tua,12/01/2026 21:15,1.67,5.5,7.0,8.0,9.0,PHG,2026-01-12 13:45:43
+62,0553051WL,Sg. Pahang di Pekan (F1),Pekan,Sungai Pahang,Sg. Pahang,12/01/2026 21:15,0.18,1.0,2.44,3.05,3.66,PHG,2026-01-12 13:45:43
+63,0551931WL,Sg. Lepar di Jam. Gelugor (F1),Kuantan,Sungai Pahang,Sg. Lepar,12/01/2026 21:15,27.31,27.0,28.5,29.25,30.0,PHG,2026-01-12 13:45:43
+64,3831401,Sg. Kuantan di Pasir Kemudi,Kuantan,Sungai Kuantan,Sg. Kuantan,12/01/2026 21:00,2.74,2.0,4.6,6.4,8.2,PHG,2026-01-12 13:45:43
+65,2630401,Sg. Pukin,Rompin,Sungai Rompin,Sg. Pukin,12/01/2026 21:00,40.13,40.8,44.0,44.3,45.0,PHG,2026-01-12 13:45:43
+66,2636482,Sg. Endau di Tanjung Gemok,Rompin,Sungai Endau (Pahang),Sg. Endau,12/01/2026 21:00,0.0,1.0,3.2,3.38,3.8,PHG,2026-01-12 13:45:43
